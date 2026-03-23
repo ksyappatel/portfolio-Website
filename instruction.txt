@@ -1,0 +1,1123 @@
+MASTER INSTRUCTION DOCUMENT
+Modern Resume / Profile / Portfolio Website
+Cosmic AI Theme Based Professional Website
+
+---
+
+1. PROJECT OBJECTIVE
+
+---
+
+Create a modern, professional, and futuristic personal resume
+and portfolio website.
+
+The website should showcase:
+
+• Professional profile
+• Skills
+• Projects
+• Experience
+• Education
+• Certifications
+• Contact information
+
+The design must look modern, trendy, and suitable for
+professional job applications.
+
+The website must be:
+
+• Fully responsive
+• Mobile optimized
+• Tablet optimized
+• Desktop optimized
+• Fast loading
+• SEO optimized
+• Accessible
+• Modern UI/UX
+• Built using reliable technologies
+
+---
+
+2. TARGET USERS
+
+---
+
+Primary users of the website:
+
+• Recruiters
+• Hiring managers
+• Clients
+• Technical interviewers
+• Professional network contacts
+
+The website must clearly present the professional profile
+and make it easy to understand the person's skills and work.
+
+---
+
+3. WEBSITE ARCHITECTURE
+
+---
+
+The website must follow modern website structure standards.
+
+Main components:
+
+1. Header
+2. Navigation Menu
+3. Hero Section
+4. Main Content Sections
+5. Call-To-Action Elements
+6. Forms
+7. Blog / Content Section (optional)
+8. Sidebar (optional)
+9. Footer
+
+Each part should guide users through the website smoothly.
+
+---
+
+4. TECHNOLOGY STACK
+
+---
+
+Frontend Framework
+Next.js (Latest Version)
+
+Language
+TypeScript
+
+Styling
+Tailwind CSS
+
+UI Components
+ShadCN UI
+
+Icons
+Lucide Icons
+
+Animation
+Framer Motion
+
+Form Handling
+React Hook Form
+
+Deployment
+Vercel
+
+Version Control
+Git + GitHub
+
+SEO Tools
+Next SEO
+
+Analytics
+Google Analytics / Plausible
+
+Optional Libraries
+Three.js
+React Three Fiber
+
+---
+
+5. DOMAIN AND URL STRUCTURE
+
+---
+
+The website must use a professional domain.
+
+Example structure:
+
+https://www.yourname.com
+
+Best practices:
+
+• Short domain name
+• Easy to spell
+• Personal branding
+• Prefer .com domain
+
+---
+
+6. HEADER SECTION
+
+---
+
+The header is the top area of the website.
+
+Purpose:
+
+• Brand identity
+• Easy navigation
+
+Header should include:
+
+• Logo or Name
+• Navigation menu
+• Resume download button
+• Contact button
+
+Features:
+
+• Sticky header
+• Mobile responsive
+• Hamburger menu for small screens
+
+---
+
+7. NAVIGATION MENU
+
+---
+
+Navigation should help users explore the site easily.
+
+Menu links:
+
+Home
+About
+Skills
+Projects
+Experience
+Education
+Certifications
+Blog (optional)
+Contact
+
+Features:
+
+• Smooth scrolling
+• Active section highlighting
+• Mobile navigation drawer
+
+---
+
+8. HERO SECTION
+
+---
+
+The hero section is the first visible section.
+
+Purpose:
+
+• Capture user attention
+• Introduce the professional profile
+
+Hero must include:
+
+• Full name
+• Professional title
+• Short tagline
+• Profile photo or avatar
+• Call-to-action buttons
+
+Example:
+
+Kashyap Patel
+Software Developer | AI Enthusiast
+
+Buttons:
+
+View Resume
+View Projects
+Contact Me
+
+Social icons:
+
+GitHub
+LinkedIn
+Email
+
+---
+
+9. ABOUT SECTION
+
+---
+
+Provide a professional introduction.
+
+Content includes:
+
+• Professional background
+• Areas of expertise
+• Experience summary
+• Career goals
+
+Keep the section short and impactful.
+
+---
+
+10. SKILLS SECTION
+
+---
+
+Display technical skills in categories.
+
+Example categories:
+
+Programming Languages
+JavaScript
+TypeScript
+Python
+Java
+
+Frameworks
+React
+Next.js
+Node.js
+
+Databases
+MongoDB
+PostgreSQL
+MySQL
+
+Tools
+Git
+Docker
+VS Code
+Postman
+
+Soft Skills
+Communication
+Leadership
+Problem solving
+
+Display format:
+
+• Skill cards
+• Icon grid
+• Progress indicators
+
+---
+
+11. EXPERIENCE SECTION
+
+---
+
+Display work history using timeline layout.
+
+Each entry must include:
+
+• Company name
+• Job role
+• Duration
+• Responsibilities
+• Technologies used
+
+Example:
+
+Software Developer
+ABC Company
+2022 – Present
+
+Responsibilities:
+Developed scalable web applications using React and Node.js.
+
+---
+
+12. PROJECTS SECTION
+
+---
+
+Projects are the most important portfolio section.
+
+Each project card should include:
+
+• Project title
+• Description
+• Technologies used
+• GitHub repository
+• Live demo link
+• Screenshot
+
+Layout:
+
+• Grid design
+• Hover animation
+• Technology tags
+
+---
+
+13. EDUCATION SECTION
+
+---
+
+Include academic background.
+
+Fields:
+
+• Degree
+• Institution
+• Graduation year
+• Achievements
+
+Example:
+
+Bachelor of Engineering
+Computer Science
+2020
+
+---
+
+14. CERTIFICATIONS SECTION
+
+---
+
+Include professional certifications.
+
+Examples:
+
+AWS Certification
+Google Cloud Certification
+Coursera Certificates
+Udemy Certificates
+
+Display using certificate cards.
+
+---
+
+15. CALL TO ACTION (CTA)
+
+---
+
+CTA buttons guide visitors.
+
+Examples:
+
+Hire Me
+Download Resume
+Contact Me
+View Projects
+
+CTA should appear multiple times across the website.
+
+---
+
+16. BLOG SECTION (OPTIONAL)
+
+---
+
+Blog improves SEO and credibility.
+
+Possible blog topics:
+
+• Technical tutorials
+• Project explanations
+• Industry insights
+• Learning experiences
+
+Features:
+
+• Blog listing page
+• Individual blog pages
+• Tags and categories
+
+---
+
+17. CONTACT SECTION
+
+---
+
+Contact form fields:
+
+Name
+Email
+Message
+
+Features:
+
+• Form validation
+• Success confirmation
+• Error handling
+
+Also display:
+
+• Email address
+• LinkedIn profile
+• GitHub profile
+• Phone number
+
+---
+
+18. FOOTER
+
+---
+
+Footer must include:
+
+• Quick navigation links
+• Social media links
+• Copyright notice
+• Contact information
+
+Example:
+
+© 2026 Kashyap Patel
+All rights reserved.
+
+---
+
+19. RESPONSIVE DESIGN
+
+---
+
+The website must work perfectly on:
+
+Mobile
+Tablet
+Desktop
+
+Responsive techniques:
+
+• Flexible grids
+• Responsive typography
+• Mobile navigation
+• Optimized images
+
+---
+
+20. PERFORMANCE OPTIMIZATION
+
+---
+
+Optimize website performance.
+
+Implement:
+
+• Image optimization
+• Lazy loading
+• Static site generation
+• Code splitting
+
+Target Lighthouse Scores:
+
+Performance 90+
+SEO 90+
+Accessibility 90+
+
+---
+
+21. SEO OPTIMIZATION
+
+---
+
+Include SEO best practices.
+
+Add:
+
+Meta title
+Meta description
+Open Graph tags
+Sitemap.xml
+Robots.txt
+Structured data
+
+---
+
+22. ACCESSIBILITY
+
+---
+
+Follow accessibility standards.
+
+Include:
+
+• Alt text for images
+• Keyboard navigation
+• Proper heading hierarchy
+• High contrast colors
+
+---
+
+23. PROJECT FOLDER STRUCTURE
+
+---
+
+Example structure:
+
+app/
+components/
+hooks/
+lib/
+styles/
+public/
+utils/
+
+Components folder:
+
+Navbar
+Hero
+About
+Skills
+Experience
+Projects
+Education
+Contact
+Footer
+
+---
+
+24. COSMIC AI THEME SYSTEM
+
+---
+
+The website must include a dynamic theme system inspired
+by space, galaxies, and artificial intelligence.
+
+Themes should reflect futuristic cosmic aesthetics.
+
+Themes must be switchable by users.
+
+Store user preference using localStorage.
+
+---
+
+25. COSMIC THEMES
+
+---
+
+Include four visual themes.
+
+1. Cosmic Sunshine (Light Mode)
+2. Cosmic Moon (Dark Mode)
+3. Cosmic Space AI (Purple AI Theme)
+4. Cosmic Nebula (Deep Space Theme)
+
+---
+
+26. COSMIC SUNSHINE THEME
+
+---
+
+Purpose:
+
+Bright professional light mode.
+
+Colors:
+
+Primary
+#FFD54F
+
+Accent
+#FFB300
+
+Background
+#FFF8E1
+
+Text
+#333333
+
+Design:
+
+• Warm golden gradients
+• Light star particles
+• Soft shadows
+
+---
+
+27. COSMIC MOON THEME
+
+---
+
+Purpose:
+
+Elegant dark developer theme.
+
+Colors:
+
+Background
+#0A0F1C
+
+Primary
+#1E2A47
+
+Accent
+#4FC3F7
+
+Text
+#E0E6F0
+
+Design:
+
+• Deep space background
+• Star shimmer effect
+• Glassmorphism UI
+
+---
+
+28. COSMIC SPACE AI THEME
+
+---
+
+Purpose:
+
+AI inspired futuristic theme.
+
+Colors:
+
+Background
+#0B001A
+
+Primary
+#7B2FF7
+
+Accent
+#00E5FF
+
+Secondary
+#BB86FC
+
+Design:
+
+• Neon glow
+• AI holographic cards
+• Neural network animation
+
+---
+
+29. COSMIC NEBULA THEME
+
+---
+
+Purpose:
+
+Deep cosmic galaxy theme.
+
+Colors:
+
+Background
+#120033
+
+Primary
+#8E44AD
+
+Accent
+#E040FB
+
+Secondary
+#5C6BC0
+
+Design:
+
+• Nebula gradients
+• Star particle effects
+• Glow highlights
+
+---
+
+30. THEME SWITCHING SYSTEM
+
+---
+
+Add theme selector in navigation bar.
+
+Theme options:
+
+Cosmic Sunshine
+Cosmic Moon
+Cosmic Space AI
+Cosmic Nebula
+
+Implementation:
+
+React Context API
+
+Persist selection using localStorage.
+
+---
+
+31. COSMIC UI EFFECTS
+
+---
+
+Add subtle visual effects.
+
+Possible effects:
+
+• Star particles
+• Parallax scrolling
+• Glow buttons
+• Hover animations
+• AI particle animation
+
+Optional libraries:
+
+Three.js
+React Three Fiber
+
+---
+
+32. HERO COSMIC VISUAL DESIGN
+
+---
+
+Hero background must adapt to active theme.
+
+Examples:
+
+Cosmic Sunshine
+Golden cosmic burst
+
+Cosmic Moon
+Starfield sky
+
+Cosmic Space AI
+AI energy core
+
+Cosmic Nebula
+Purple nebula explosion
+
+---
+
+33. FINAL DELIVERABLE
+
+---
+
+The AI should produce:
+
+• Complete project code
+• Responsive layout
+• Theme system
+• Clean UI components
+• SEO optimized pages
+• Deployment instructions
+• Documentation
+
+The final website must look modern,
+professional, and futuristic.
+
+END OF MASTER INSTRUCTION DOCUMENT
+
+---
+
+34. COSMIC INTERACTIVE BACKGROUND SYSTEM
+
+---
+
+The website must include a dynamic cosmic background that
+creates an immersive futuristic experience.
+
+The background should include:
+
+• Animated galaxy
+• Moving nebula clouds
+• Planets
+• Stars
+• Cosmic particles
+
+The background must react to user scroll and theme changes.
+
+---
+
+35. BACKGROUND TECHNOLOGY
+
+---
+
+Use modern GPU-accelerated technologies.
+
+Recommended libraries:
+
+Primary:
+Three.js
+
+React Integration:
+React Three Fiber
+
+Optional:
+Vanta.js
+GSAP (for scroll effects)
+
+These tools will create smooth animations with minimal
+performance impact.
+
+---
+
+36. GALAXY BACKGROUND
+
+---
+
+The main background should represent a galaxy or nebula.
+
+Elements included:
+
+• Cosmic dust clouds
+• Stars
+• Light particles
+• Nebula gradient
+
+The galaxy should slowly move to create a sense of depth.
+
+Animation behavior:
+
+• Slow drifting motion
+• Subtle rotation
+• Particle shimmer
+
+---
+
+37. PLANET SYSTEM
+
+---
+
+Planets should be placed across the background.
+
+Examples:
+
+• Large planet near bottom corner
+• Medium planets mid-screen
+• Small distant planets
+
+Planet properties:
+
+• 3D sphere
+• Light reflection
+• Atmospheric glow
+
+---
+
+38. SCROLL BASED PLANET MOVEMENT
+
+---
+
+Planets should move based on scroll position.
+
+Example behaviors:
+
+As user scrolls down:
+
+• Planets slowly shift position
+• Some planets rotate
+• Some planets move horizontally
+• Some planets move vertically
+
+This creates a parallax space effect.
+
+Implementation options:
+
+React Scroll
+Framer Motion
+GSAP ScrollTrigger
+
+Example behavior:
+
+Hero section planet moves slowly left
+
+Projects section planet rotates slowly
+
+Footer section planet fades into background
+
+---
+
+39. PARALLAX COSMIC DEPTH
+
+---
+
+Create multiple background layers.
+
+Layer 1
+Distant stars (slow movement)
+
+Layer 2
+Nebula clouds (medium movement)
+
+Layer 3
+Planets (scroll movement)
+
+Layer 4
+Foreground particles
+
+This creates a deep space visual experience.
+
+---
+
+40. THEME REACTIVE BACKGROUND COLORS
+
+---
+
+The cosmic background must change colors depending
+on the active theme.
+
+Themes and background styles:
+
+---
+
+## Cosmic Sunshine (Light Mode)
+
+Galaxy color:
+
+Golden nebula
+Warm yellow clouds
+Soft sunlight glow
+
+Star color:
+
+Warm white
+
+Planet color:
+
+Light golden tones
+
+Nebula gradient:
+
+Yellow → orange → soft gold
+
+---
+
+## Cosmic Moon (Dark Mode)
+
+Galaxy color:
+
+Deep blue
+Dark cosmic clouds
+
+Star color:
+
+White / silver
+
+Planet color:
+
+Blue / gray tones
+
+Nebula gradient:
+
+Dark navy → deep blue → black
+
+---
+
+## Cosmic Space AI (Purple Theme)
+
+Galaxy color:
+
+Electric purple
+Neon violet clouds
+
+Star color:
+
+White / neon blue
+
+Planet color:
+
+Purple / cyan glow
+
+Nebula gradient:
+
+Purple → magenta → indigo
+
+---
+
+## Cosmic Nebula Theme
+
+Galaxy color:
+
+Magenta nebula
+Pink cosmic clouds
+
+Star color:
+
+Bright white
+
+Planet color:
+
+Purple / pink
+
+Nebula gradient:
+
+Magenta → purple → deep violet
+
+---
+
+41. PLANET THEME ADAPTATION
+
+---
+
+Planets must change appearance with themes.
+
+Examples:
+
+Cosmic Sunshine
+Golden glowing planet
+
+Cosmic Moon
+Dark rocky planet
+
+Cosmic Space AI
+Futuristic AI core planet
+
+Cosmic Nebula
+Purple gas giant
+
+---
+
+42. PERFORMANCE OPTIMIZATION
+
+---
+
+The cosmic background must remain lightweight.
+
+Requirements:
+
+• Maintain 60 FPS animation
+• Use GPU acceleration
+• Limit particle count
+• Lazy load heavy assets
+
+Use techniques:
+
+• requestAnimationFrame
+• optimized shaders
+• canvas rendering
+
+Disable heavy effects on low power devices.
+
+---
+
+43. MOBILE OPTIMIZATION
+
+---
+
+On mobile devices:
+
+Reduce:
+
+• particle count
+• background complexity
+• animation speed
+
+Keep smooth scrolling.
+
+---
+
+44. HERO COSMIC EXPERIENCE
+
+---
+
+The hero section should show the strongest cosmic
+visual effect.
+
+Include:
+
+• Galaxy core
+• Light rays
+• Large planet
+• Star particles
+
+The animation should slowly react to mouse movement.
+
+---
+
+45. OPTIONAL ADVANCED EFFECTS
+
+---
+
+Optional enhancements:
+
+• Shooting stars
+• AI neural particles
+• Cosmic energy waves
+• Light rays
+• Space dust trails
+
+Use subtle effects to avoid distraction.
+
+---
+
+## END OF COSMIC BACKGROUND SYSTEM

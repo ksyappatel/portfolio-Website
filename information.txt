@@ -1,0 +1,239 @@
+WEBSITE CONTENT INPUT
+Personal Portfolio Website – Kashyap Patel
+Website Identity
+
+Name:
+Kashyap Patel
+
+Professional Title:
+Digital Transformation Engineer (AI & Automation)
+
+Tagline:
+Transforming complex manual workflows into intelligent automated systems using AI, data engineering, and modern automation platforms.
+
+Short Professional Summary:
+Digital Transformation Engineer with experience designing automation solutions, improving data quality systems, and optimising operational workflows in regulated environments. Skilled at identifying inefficient manual processes and transforming them into scalable automated systems using Python, SQL, and Microsoft Power Platform tools.
+
+Hero Section
+
+Headline:
+Digital Transformation Engineer (AI & Automation)
+
+Subheadline:
+Designing intelligent automation solutions that convert complex manual workflows into scalable, data-driven systems.
+
+Short Introduction:
+I specialise in process automation, data quality engineering, and AI-assisted workflow transformation. My work focuses on analysing operational bottlenecks and designing practical automation solutions that improve efficiency, accuracy, and governance.
+
+Call to Action Buttons:
+
+View Projects
+Explore Automation Solutions
+Contact Me
+
+About Me
+
+I am a Digital Transformation Engineer focused on automation engineering, workflow optimisation, and AI-assisted process transformation.
+
+My work involves analysing complex operational systems, identifying inefficiencies, and implementing automation solutions that improve data accuracy, reduce manual effort, and enable scalable digital operations.
+
+At S&P Global, I have worked on multiple initiatives that transformed manual processes into automated workflows. These improvements enhanced operational efficiency, improved reporting transparency, and strengthened data governance practices.
+
+I combine technical expertise in automation tools with strong analytical thinking to design practical solutions for real-world business problems.
+
+My professional interests include:
+
+AI-assisted workflow engineering
+Automation system design
+Data quality engineering
+Operational efficiency transformation
+Scalable automation frameworks
+
+Core Expertise
+Automation Engineering
+
+Process automation development
+Manual-to-automated workflow transformation
+Operational efficiency improvement
+Automation opportunity discovery
+
+Data Engineering & Analytics
+
+Data quality monitoring
+Root cause analysis
+SQL-driven analytics and reporting
+Operational performance tracking
+
+AI-Assisted Solutions
+
+AI-assisted logic design
+Prompt engineering and context engineering
+Intelligent workflow optimisation
+AI-supported automation research
+
+Platforms & Tools
+
+Python automation scripting
+SQL Server database queries
+Microsoft Power Automate
+Power BI dashboards
+Advanced Excel modelling
+Adobe Acrobat automation scripting
+
+Professional Experience
+S&P Global
+
+Digital Transformation & Data Quality Analyst
+Ahmedabad, India | Aug 2023 – Present
+
+Responsible for improving operational workflows, monitoring data quality systems, and designing automation solutions to support scalable business operations.
+
+Key Responsibilities
+
+Monitor production datasets and ensure high data quality standards.
+
+Identify recurring operational issues through structured data analysis.
+
+Design automation workflows using Microsoft Power Automate to eliminate manual monitoring tasks.
+
+Develop SQL-driven dashboards and automated reporting systems.
+
+Analyse manual processes and redesign them into automated workflows using scripting and automation tools.
+
+Collaborate with stakeholders to implement scalable automation solutions across teams.
+
+Key Projects
+End-to-End Documentation Automation
+
+Designed and implemented a Python-based automation system to replace a fully manual document creation workflow.
+
+The automation system processes structured Excel data and generates organised PDF manuals with bookmarks and indexing.
+
+Impact:
+
+Eliminated repetitive manual document creation
+Improved workflow consistency
+Enabled scalable document generation
+
+Technologies:
+
+Python
+pandas
+openpyxl
+PyPDF
+SharePoint
+
+GitHub Repository:
+https://github.com/ksyappatel/Forms-Automation
+
+PDF Workflow Optimisation
+
+Identified repetitive actions within PDF workflows and developed automation scripts using Adobe Acrobat JavaScript.
+
+Implemented user-friendly automation buttons enabling complex tasks to be completed with a single action.
+
+Impact:
+
+Removed thousands of repetitive manual interactions
+Improved productivity across the team
+Reduced operational errors
+
+Technologies:
+
+Adobe Acrobat Pro
+JavaScript
+
+GitHub Repository:
+https://github.com/ksyappatel/ADOBE-JS
+
+Real-Time Data Quality Monitoring System
+
+Developed an automated monitoring system that detects data issues and sends real-time notifications using Microsoft Teams.
+
+The system integrates Power Automate with SQL and Excel dashboards to enable proactive issue detection.
+
+Impact:
+
+Replaced manual monitoring processes
+Improved response time for operational issues
+Enhanced governance visibility
+
+Technologies:
+
+Power Automate
+SQL Server
+Microsoft Teams
+Excel
+
+Previous Experience
+HRS Alluglaze
+
+Site Engineer – Project Coordination
+Ahmedabad, India | Apr 2021 – Jan 2023
+
+Coordinated contractors and project stakeholders across construction projects.
+
+Maintained project schedules, documentation, and reporting.
+
+Monitored project risks and ensured compliance with quality standards.
+
+Education
+
+Bachelor of Engineering – Civil Engineering
+Sal Institute of Technology and Engineering Research
+Graduated: 2019
+
+Certifications
+
+Google Data Analytics Professional Certificate
+Coursera – 2023
+
+Technical Stack
+
+Programming & Automation
+Python
+SQL Server
+
+Automation Platforms
+Microsoft Power Automate
+Power Platform
+
+Analytics Tools
+Power BI
+Excel
+Power Query
+
+Development Tools
+VS Code
+Adobe Acrobat Pro
+
+Platforms
+Microsoft 365
+SharePoint
+GitHub
+
+Media & Demonstrations
+Automation Demonstration Video
+
+YouTube Video:
+https://www.youtube.com/shorts/1KTvgIvnd1Q
+
+This video demonstrates automation concepts and workflow improvements related to automation engineering and digital transformation projects.
+
+Contact Information
+
+Location
+Ahmedabad, India
+
+Email
+ksyappatel@gmail.com
+
+GitHub
+https://github.com/ksyappatel
+
+LinkedIn
+https://linkedin.com/in/kashyap-patel-7602381a0
+
+Personal Mission
+
+To design intelligent automation systems that transform inefficient manual operations into scalable digital workflows.
